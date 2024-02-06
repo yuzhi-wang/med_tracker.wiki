@@ -1,16 +1,22 @@
 ## Project Overview
 This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
 
+Problem- Hospitals and healthcare centers face big challenges in taking care of patients and running their operations smoothly. Some of the main problems are poor communication between patients and their doctors, trouble in organizing appointments and using medical resources properly, and difficulties in handling patient records efficiently. These issues can cause longer waiting times for patients, mistakes in treatment, and generally lower quality healthcare. Patients often find it hard to get their health information and arrange their medical visits. At the same time, doctors and nurses have a hard time planning patient care and making sure all resources are used well.
+
 ## Roles
 
+The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead:Yuzhi Wang
-- Project Manager:Sushmita Bahala
-- Developers:Sushmita Bahala, Yuzhi Wang, Kaijie Ma, Manoj Kumar Reddy Buthukuri, Manoj sai Naramreddy
-- Test Lead:Manoj Kumar Reddy Buthukuri
-- UX Designer:Yuzhi Wang
-- Risk Management:Kaijie Ma
-- Requirements Engineer:Manoj sai Naramreddy
+- Project Lead:
+- Project Manager:
+- Development Lead:
+- Architect:
+- Developers:
+- DevOps lead:
+- Test Lead:
+- UX Designer:
+- Risk Management:
+- Requirements Engineer:
 
 ## Communications Plan
 
