@@ -1,4 +1,6 @@
 ## Project Overview
+Project Description - Med Tracker is a user-friendly digital platform designed to streamline hospital operations, benefiting patients, doctors, and hospital staff. By offering instant access to crucial information, it enhances the overall efficiency of hospital functions and improves patient satisfaction. This platform simplifies various hospital processes, making it easier for everyone involved to manage their tasks effectively.
+
 Problem Statement:
 Healthcare faces challenges like poor communication, inefficient scheduling, and difficult patient record management. These issues cause longer wait times, potential care errors, and lower quality service. Patients struggle to access information and manage appointments, while healthcare providers find it hard to coordinate care and resources.
 
