@@ -20,10 +20,15 @@ For patients, Med Tracker includes a Patient Portal where they can effortlessly 
 Goal: To keep the project on track, solve technical problems, and optimize teamwork.
 
 Frequency: Twice a week, Tuesdays and Thursdays.
+
 Duration: 2-3 hours, adjusted as needed.
+
 Participants: All team members.
+
 Content: Progress report, problem discussion, next steps.
+
 Preparation: Each member should prepare a progress update for his/her section.
+
 Meeting Tools: Online video conferencing software such as Zoom to ensure remote members can participate.
 
 
