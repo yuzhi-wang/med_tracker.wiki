@@ -48,7 +48,20 @@ Med Track solves these problems with a digital platform that improves communicat
 
 
 ## Risks
-Describe any risks that you see for this project, and how they will be track and monitored.
+Data Security and Privacy Risks:
+Risk: Potential breaches of sensitive medical data.
+Monitoring: Continuous security audits and compliance checks.
+Mitigation: Employ robust encryption methods, adhere to data protection regulations, and educate users on security best practices.
+
+User Adoption Risks:
+Risk: Resistance to change from staff and patients accustomed to traditional systems.
+Monitoring: Conduct surveys and feedback sessions to gauge user sentiment.
+Mitigation: Implement comprehensive training programs and create user-friendly interfaces.
+
+Technology Obsolescence Risks:
+Risk: Rapid technological changes making the platform outdated.
+Monitoring: Keeping track of emerging technologies in healthcare IT.
+Mitigation: Design the system with scalability and flexibility to adapt to new technologies.
 
 ## Assumptions 
 State any assumptions you have about this project.
