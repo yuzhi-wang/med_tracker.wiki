@@ -48,7 +48,19 @@ Preparation: The member reporting the problem should prepare a description of th
 Meeting tool: Instant messaging software such as Whatsapp to quickly call a meeting.
 
 ### Status meetings
-Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
+Objective: To report project progress and obtain feedback from the instructor.
+
+Frequency: Every two weeks or as required by instructor.
+
+Duration: Usually 30 minutes to 1 hour.
+
+Participants: Project manager, instructor.
+
+Content: Project progress report, problems and challenges encountered, next steps.
+
+Preparation: The project manager prepares a progress report PowerPoint with key milestones, progress updates, critical issues, and areas for decision making.
+
+Meeting Tools: Online or offline meeting room suitable for formal debriefing, ensure high quality presentation equipment is available.
 
 
 ## Risks
