@@ -29,9 +29,6 @@ If a problem does arise, never surprise your manager.  Schedule a meeting at his
 ### Status meetings
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
 
-## Timeline and Milestones
-
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
 
 ## Risks
 Describe any risks that you see for this project, and how they will be track and monitored.
