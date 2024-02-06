@@ -3,18 +3,14 @@ This is where you would provide a brief description of the project, at most 2 pa
 
 ## Roles
 
-The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead:
-- Project Manager:
-- Development Lead:
-- Architect:
-- Developers:
-- DevOps lead:
-- Test Lead:
-- UX Designer:
-- Risk Management:
-- Requirements Engineer:
+- Project Lead:Yuzhi Wang
+- Project Manager:Sushmita Bahala
+- Developers:Sushmita Bahala, Yuzhi Wang, Kaijie Ma, Manoj Kumar Reddy Buthukuri, Manoj sai Naramreddy
+- Test Lead:Manoj Kumar Reddy Buthukuri
+- UX Designer:Yuzhi Wang
+- Risk Management:Kaijie Ma
+- Requirements Engineer:Manoj sai Naramreddy
 
 ## Communications Plan
 
