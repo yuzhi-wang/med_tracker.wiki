@@ -29,34 +29,22 @@ Med Track solves these problems with a digital platform that improves communicat
 
 
 ### Issues meetings
-Goal: To quickly resolve unexpected issues that arise during a project.
-
-Frequency: On an as-needed basis, when there is a critical issue that requires teamwork to resolve.
-
-Duration: Usually no more than 1 hour.
-
-Participants: Team members associated with the problem, or all team members (depending on the nature of the problem).
-
-Content: Description of the problem, discussion of possible solutions, decision making.
-
-Preparation: The member reporting the problem should prepare a description of the problem and the solutions that have been tried in advance.
-
-Meeting tool: Instant messaging software such as Whatsapp to quickly call a meeting.
+- Goal: To quickly resolve unexpected issues that arise during a project.
+- Frequency: On an as-needed basis, when there is a critical issue that requires teamwork to resolve.
+- Duration: Usually no more than 1 hour.
+- Participants: Team members associated with the problem, or all team members (depending on the nature of the problem).
+- Content: Description of the problem, discussion of possible solutions, decision making.
+- Preparation: The member reporting the problem should prepare a description of the problem and the solutions that have been tried in advance.
+- Meeting tool: Instant messaging software such as Whatsapp to quickly call a meeting.
 
 ### Status meetings
-Goal: To report project progress and obtain feedback from the instructor.
-
-Frequency: Every two weeks or as required by instructor.
-
-Duration: Usually 30 minutes to 1 hour.
-
-Participants: Project manager, instructor.
-
-Content: Project progress report, problems and challenges encountered, next steps.
-
-Preparation: The project manager prepares a progress report PowerPoint with key milestones, progress updates, critical issues, and areas for decision making.
-
-Meeting Tools: Online or offline meeting room suitable for formal debriefing, ensure high quality presentation equipment is available.
+- Goal: To report project progress and obtain feedback from the instructor.
+- Frequency: Every two weeks or as required by instructor.
+- Duration: Usually 30 minutes to 1 hour.
+- Participants: Project manager, instructor.
+- Content: Project progress report, problems and challenges encountered, next steps.
+- Preparation: The project manager prepares a progress report PowerPoint with key milestones, progress updates, critical issues, and areas for decision making.
+- Meeting Tools: Online or offline meeting room suitable for formal debriefing, ensure high quality presentation equipment is available.
 
 
 ## Risks
