@@ -48,7 +48,7 @@ Preparation: The member reporting the problem should prepare a description of th
 Meeting tool: Instant messaging software such as Whatsapp to quickly call a meeting.
 
 ### Status meetings
-Objective: To report project progress and obtain feedback from the instructor.
+Goal: To report project progress and obtain feedback from the instructor.
 
 Frequency: Every two weeks or as required by instructor.
 
