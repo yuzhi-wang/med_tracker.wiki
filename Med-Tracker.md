@@ -33,7 +33,19 @@ Meeting Tools: Online video conferencing software such as Zoom to ensure remote 
 
 
 ### Issues meetings
-If a problem does arise, never surprise your manager.  Schedule a meeting at his or her earliest convenience.  This section describes how alerts will arise and the governance of when to trigger an alert – usually after a discussion at a working team meeting.
+Goal: To quickly resolve unexpected issues that arise during a project.
+
+Frequency: On an as-needed basis, when there is a critical issue that requires teamwork to resolve.
+
+Duration: Usually no more than 1 hour.
+
+Participants: Team members associated with the problem, or all team members (depending on the nature of the problem).
+
+Content: Description of the problem, discussion of possible solutions, decision making.
+
+Preparation: The member reporting the problem should prepare a description of the problem and the solutions that have been tried in advance.
+
+Meeting tool: Instant messaging software such as Whatsapp to quickly call a meeting.
 
 ### Status meetings
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
