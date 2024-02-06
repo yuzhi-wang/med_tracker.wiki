@@ -1,7 +1,9 @@
 ## Project Overview
-Project Description - Med Tracker is a user-friendly digital platform designed to streamline hospital operations, benefiting patients, doctors, and hospital staff. By offering instant access to crucial information, it enhances the overall efficiency of hospital functions and improves patient satisfaction. This platform simplifies various hospital processes, making it easier for everyone involved to manage their tasks effectively.
+Problem Statement:
+Healthcare faces challenges like poor communication, inefficient scheduling, and difficult patient record management. These issues cause longer wait times, potential care errors, and lower quality service. Patients struggle to access information and manage appointments, while healthcare providers find it hard to coordinate care and resources.
 
-For patients, Med Tracker includes a Patient Portal where they can effortlessly manage appointments, view crucial details like appointment times, medication collection reminders, and availability of necessary medical equipment. This ensures patients are well-prepared and informed about their treatments. Doctors and nurses benefit from dedicated dashboards that provide up-to-date information on medical equipment and patient care. Doctors can efficiently plan treatments and consultations, while nurses have an organized system for managing schedules, administering medication, and patient care. The platform also equips hospital administrators with robust tools for inventory management, staff scheduling, and patient record maintenance, promoting seamless hospital administration and operation.
+Solution – Med Track:
+Med Track solves these problems with a digital platform that improves communication, streamlines scheduling, and manages patient records better. It offers dashboards for patients, doctors, nurses, and administrators, making information easy to access and appointments simpler to manage. This leads to shorter wait times, better informed patients, and more efficient care. The goal is a more connected, efficient healthcare environment with better patient outcomes and smoother operations.
 
 ## Roles
 
