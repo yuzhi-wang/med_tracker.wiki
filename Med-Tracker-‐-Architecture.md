@@ -15,6 +15,7 @@ AWS
 ### High-Level Context View
 ![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/MedTrackerUML.png)
 ### Container View
+![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/MedTrackerContainerView.png)
 
 ## Non-functional requirements
 
