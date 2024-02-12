@@ -31,6 +31,12 @@ AWS
 ![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/MedTrackerContainerView.png)
 
 ## Non-functional requirements
+Addressing the non-functional requirements (NFRs) is crucial to ensure the solution not only meets its functional goals but also delivers a robust, reliable, and user-friendly experience. Here's how MedTracker addresses various NFRs:
+- Privacy and Security: Adheres to HIPAA guidelines, employing end-to-end encryption, and secure authentication to safeguard user data.
+- Quality and Testability: Embraces CI/CD with extensive testing to ensure high-quality releases, supported by automated and manual QA processes. Leveraging SonarCloud for continuous code quality and security inspections, and integrating it into our CI/CD pipeline to automatically analyze every commit for bugs, vulnerabilities, and code smells
+- Capacity and Scalability: Utilizes AWS to scale resources dynamically, supporting peak loads efficiently with plans for future expansion.
+- Availability and Reliability: Targets 99.9% uptime using AWS's Elastic Load Balancing and Auto Scaling, backed by regular data backups and a disaster recovery strategy.
+- Usability: Designed for ease of use across all user groups, incorporating user feedback.
 
 ## Assumptions
 We will mock an entire hospital database with specific information. This includes personal information about doctors, nurses, administrators and patients, and information about various medical devices.
