@@ -6,7 +6,7 @@
 JavaScript, JSX, html, css
 
 ### Tools
-React，Node, Firebase, Developer IDEs (VScode, Webstorm)
+React, Node, Firebase, Developer IDEs (VScode, Webstorm)
 ### Infrastructure
 AWS
 
