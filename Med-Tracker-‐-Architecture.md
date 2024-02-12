@@ -3,8 +3,12 @@
 ## Technology Stack
 
 ### Languages
+JavaScript, JSX, html, css
+
 ### Tools
+React，Node, Firebase, Developer IDEs (VScode, Webstorm)
 ### Infrastructure
+AWS
 
 ## Solution Design
 
