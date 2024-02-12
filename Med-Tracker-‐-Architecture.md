@@ -7,6 +7,9 @@ MedTracker is a web-based application with a responsive design to ensure accessi
 ### Hosting
 The platform will be hosted on a secure cloud infrastructure to ensure scalability, reliability, and security. Leveraging cloud services enables us to provide a seamless experience for users and ensures that the platform can handle varying loads, especially during peak usage times. The cloud environment also facilitates easy updates and maintenance without disrupting the service.
 
+### Types of Users
+- Patients: Patients can use the Patient Portal to manage medical appointments, access appointment schedules and check equipment availability. 
+
 ## Technology Stack
 
 ### Languages
