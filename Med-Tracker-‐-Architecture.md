@@ -18,3 +18,4 @@ AWS
 ## Non-functional requirements
 
 ## Assumptions
+We will mock an entire hospital database with specific information. This includes personal information about doctors, nurses, administrators and patients, and information about various medical devices.
