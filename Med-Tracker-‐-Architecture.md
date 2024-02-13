@@ -8,7 +8,7 @@ MedTracker is a web-based application with a responsive design to ensure accessi
 The platform will be hosted on a secure cloud infrastructure to ensure scalability, reliability, and security. Leveraging cloud services enables us to provide a seamless experience for users and ensures that the platform can handle varying loads, especially during peak usage times. The cloud environment also facilitates easy updates and maintenance without disrupting the service.
 
 ### Types of Users
-- Patients: Patients can use the Patient dashboard to access appointment schedules and to send medical appointments requests.  
+- Patients: Patients can create patient accounts for themselves and use that to access the patient dashboard. Patients can use the Patient dashboard to access appointment schedules and to send medical appointments requests.  
 - Doctors: Doctors have access to the Doctor Dashboard, which provides medical equipment status, appointment management and  patient record management. This dashboard supports effective treatment planning and streamlines patient consultations.
 - Nurses: Nurses benefit from a dedicated interface for managing doctor schedules. 
 - Hospital Administrators: Administrators use the Admin Dashboard to manage hospital operations efficiently. This includes tools for appointment management, staff management, and patient record management.
