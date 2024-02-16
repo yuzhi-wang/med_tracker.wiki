@@ -21,7 +21,7 @@ JavaScript, JSX, html, css
 ### Tools
 React, Node, Firebase, Developer IDEs (VScode, Webstorm)
 ### Infrastructure
-AWS
+Firebase, AWS
 
 ## Solution Design
 
