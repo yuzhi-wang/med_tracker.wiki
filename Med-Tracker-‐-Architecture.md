@@ -28,7 +28,7 @@ Firebase, AWS
 ### High-Level Context View
 ![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/Med%20Tracker%20Context%20Diagram.png)
 ### Container View
-![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/Med%20tracker%20container%20view.png)
+![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/Med%20Tracker%20Container%20Diagram.png)
 ### Architecture layer
 ![](https://github.com/yuzhi-wang/med_tracker/blob/main/image/MedTrackerContainerView.png)
 
