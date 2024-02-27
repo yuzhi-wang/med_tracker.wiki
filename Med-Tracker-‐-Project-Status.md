@@ -49,21 +49,19 @@ describe what the team members are working on in the past week, how they are pro
 
 * **Sushmita**: Part of Sign in, Patient Dashboard and edit patient information .
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** To be planned as per team task
 
-* **Kaijie**: Worked on the Enhancing the product detail gathering.
+* **Kaijie**: Discussion on the functionality.
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:**  Nurse and Doctor page - change doctor meeting status + view appointment details.
 
-* **Manoj Kumar**: Manually testing the application.
+* **Manoj Kumar**: 
 
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
+  **Next week:** 
 
-* **Manoj Sai**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
+* **Manoj Sai**: 
 
-  **Next week:** Trail of usability testing of the system. Updating final report.
+  **Next week:** 
 
 ## Past week team activities:
 * Meetings - Working group meeting (ALL) 02/20/2024
