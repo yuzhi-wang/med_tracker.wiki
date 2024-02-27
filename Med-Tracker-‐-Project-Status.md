@@ -51,7 +51,7 @@ describe what the team members are working on in the past week, how they are pro
 
   **Next week:** To be planned as per team task after Mid of sprint 1
 
-* **Kaijie**: Discussion on the functionality.
+* **Kaijie**: Discussion on the functionality, css setup
 
   **Next week:**  Nurse and Doctor page - change doctor meeting status + view appointment details.
 
