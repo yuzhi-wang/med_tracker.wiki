@@ -1,4 +1,4 @@
-# Project {Med-Tracker} Status Update
+# Project Med-Tracker Status Update
 ## Mid of sprint 1
 ## Date:  2024-2-26
 ## Major Project Feature Summary:
