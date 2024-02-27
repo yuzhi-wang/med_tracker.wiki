@@ -49,7 +49,7 @@ describe what the team members are working on in the past week, how they are pro
 
 * **Sushmita**: Part of Sign in, Patient Dashboard and edit patient information .
 
-  **Next week:** To be planned as per team task
+  **Next week:** To be planned as per team task after Mid of sprint 1
 
 * **Kaijie**: Discussion on the functionality.
 
