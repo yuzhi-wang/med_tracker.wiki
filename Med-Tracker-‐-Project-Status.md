@@ -17,13 +17,14 @@ include here the list of major features of the project that are in scope to be c
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Sign Up / Sign In | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| Notification feature - notify the user when an item is about to expire | ✅ | 100% |
-| Barcode scanning  | ⛔️ | 0% |
-| Add expired item feature | 🔶 | 50% |
-| Estimation fetaure - estimates the expiration date based on the product category type | 🔶 | 25% |
-| ... | ✅ | 100% |
+| Signup and Login Page | ✅ | 100% |
+| Appointment Management |  🔶  | 10% |
+| Equipment Management | ⛔️ | 0% |
+| Patient Dashboard| 🔶 | 25% |
+| Doctor Dashboard | ⛔️ | 0% |
+| Nurse Dashboard| ⛔️ | 0% |
+| Test| ⛔️ | 0% |
+| Devops(CI/CD,Sonar Cloud, Deployments)| ⛔️ | 0% |
 
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
