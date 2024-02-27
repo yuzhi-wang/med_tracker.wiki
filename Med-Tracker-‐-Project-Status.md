@@ -55,7 +55,7 @@ describe what the team members are working on in the past week, how they are pro
 
   **Next week:**  Nurse and Doctor page - change doctor meeting status + view appointment details.
 
-* **Manoj Kumar**: 
+* **Manoj Kumar**: Patient information record creation
 
   **Next week:** 
 
