@@ -29,54 +29,49 @@ include here the list of major features of the project that are in scope to be c
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
 
-describe the overall status of the project, for example:  The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
+Project is in initial phase of development and we are currently in Sprint1.
 
 ## Team Status Summary:
-describe here in general what the team is focused on.  For example:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+Team is currently working on the stories as mentioned below:
+Admin dashboard
+Patient dashboard
 
 ## Team Goals for the upcoming week: 
-describe what are the goals of the team in the upcoming week, for example:
-- Integration of expense report feature on the front end.
-- Writing unit tests.
-
+Patient record creation
+Doctor appointment create
 
 ## Individual Team Member Status:
 describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+* **Yuzhi**: Worked on Project Setup, Firebase, SignIn and Signout, Account role Authentication.
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** Admin Dashboard and Doctor appointment creation.
 
-* **Bob**: Bug solving and writing unit test.
+* **Sushmita**: Part of Sign in, Patient Dashboard and edit patient information .
 
   **Next week:** Continue Writing unit tests and Bug fixing.
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Kaijie**: Worked on the Enhancing the product detail gathering.
 
   **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
 
-* **Divyesh**: Manually testing the application.
+* **Manoj Kumar**: Manually testing the application.
 
   **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
                  application.
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
+* **Manoj Sai**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed.
 
   **Next week:** Trail of usability testing of the system. Updating final report.
 
 ## Past week team activities:
-describe what the team activities were (meetings, discussions, etc)
+* Meetings - Working group meeting (ALL) 02/20/2024
+* Discussion - Yuzhi, Kaijie, Sushmita  02/21/2024
+* Pair programming - (Yuzhi & Sushmita) 02/22/2024, 02/23/2024, 02/25/2024
 
-Description of activities in the past week, the date, and who was involved
-
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
 
 ## Team Project Decisions:
-describe any major decisions taken by the team in the past week
-
 * No changes since last week
 
 ## Other Comments:
