@@ -12,9 +12,6 @@
 
 **Major Project Feature % completed to date**
 
-include here the list of major features of the project that are in scope to be completed by the end of the semester.  
-
-
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Signup and Login Page | ✅ | 100% |
@@ -27,7 +24,7 @@ include here the list of major features of the project that are in scope to be c
 | Devops(CI/CD,Sonar Cloud, Deployments)| ⛔️ | 0% |
 
 
-## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
+## Current Project Status Summary:
 
 Project is in initial phase of development and we are currently in Sprint1.
 
@@ -41,7 +38,6 @@ Patient record creation
 Doctor appointment create
 
 ## Individual Team Member Status:
-describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
 
 * **Yuzhi**: Worked on Project Setup, Firebase, SignIn and Signout, Account role Authentication.
     
