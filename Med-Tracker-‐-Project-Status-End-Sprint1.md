@@ -18,10 +18,10 @@
 | Appointment Management |  🔶  | 30% |
 | Equipment Management | ⛔️ | 0% |
 | Patient Dashboard| 🔶 | 25% |
-| Doctor Dashboard | ⛔️ | 20% |
-| Nurse Dashboard| ⛔️ | 20% |
-| Test| ⛔️ | 5% |
-| Devops(CI/CD,Sonar Cloud, Deployments)| ⛔️ | 33% |
+| Doctor Dashboard | 🔶 | 20% |
+| Nurse Dashboard| 🔶 | 20% |
+| Test| 🔶 | 5% |
+| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 33% |
 
 
 ## Current Project Status Summary:
