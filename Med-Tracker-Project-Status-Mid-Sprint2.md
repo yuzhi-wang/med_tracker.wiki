@@ -30,10 +30,10 @@ Project is in mid phase of development and we are currently in Sprint2.
 
 ## Team Status Summary:
 Team is currently working on the stories as mentioned below:
-Admin dashboard
-Patient dashboard
-Doctor dashboard
-Nurse dashboard
+ Admin dashboard
+ Patient dashboard
+ Doctor dashboard
+ Nurse dashboard
 
 ## Team Goals for the upcoming week: 
 Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis
