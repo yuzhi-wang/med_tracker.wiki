@@ -15,54 +15,61 @@
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Signup and Login Page | ✅ | 100% |
-| Appointment Management |  🔶  | 10% |
+| Appointment Management |  🔶  | 60% |
 | Equipment Management | ⛔️ | 0% |
 | Patient Dashboard| 🔶 | 60% |
 | Doctor Dashboard | 🔶 | 60% |
 | Nurse Dashboard| 🔶 | 70% |
-| Test| ⛔️ | 0% |
-| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 20% |
+| Test| 🔶 | 5% |
+| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 33% |
 
 
 ## Current Project Status Summary:
 
-Project is in initial phase of development and we are currently in Sprint1.
+Project is in initial phase of development and we are currently in Sprint2.
 
 ## Team Status Summary:
 Team is currently working on the stories as mentioned below:
 Admin dashboard
 Patient dashboard
+Doctor dashboard
+Nurse dashboard
 
 ## Team Goals for the upcoming week: 
-Patient record creation
-Doctor appointment create
+Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis
+Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code)
+Admin should be able to view all the Appointments(same and Nurse and Doctor)
+New pages for Appointment creation in Patient and Admin
+Admin account management(ex- change role)
 
 ## Individual Team Member Status:
 
-* **Yuzhi**: Worked on Project Setup, Firebase, SignIn and Signout, Account role Authentication.
+* **Yuzhi**: Worked on Admin and  Patient dashboard, appointment management service
     
-  **Next week:** Admin Dashboard and Doctor appointment creation.
+  **Next week:** Admin should be able to view all the Appointments(same and Nurse and Doctor), New pages for Appointment creation in Patient and Admin
 
-* **Sushmita**: Part of Sign in, Patient Dashboard and edit patient information .
+* **Sushmita**: Patient can view all the Appointment and details(Pending,Accepted,OnTime, Expired)
+                Nurse and Doctor can view all the Pending appointments(mark the status to Accepted)
+                Nurse can add vitals for the Accepted appointments and mark the appointment to OnTime
+                Doctor can add Diagnosis and Treatment plan for the onTime appointments
 
-  **Next week:** To be planned as per team task after Mid of sprint 1
+  **Next week:** Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis patient records
+                 Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code)
 
-* **Kaijie**: Discussion on the functionality, css setup
+* **Kaijie**: Learning on the Jest Test Cases
 
-  **Next week:**  Nurse and Doctor page - change doctor meeting status + view appointment details.
+  **Next week:**  Working for Jest test cases for different dashboards and functionalities.
 
-* **Manoj Kumar**: Patient information record creation
-
-  **Next week:** 
+* **Manoj Kumar**:
+  **Next week:** Admin account management (ex - change role)
 
 * **Manoj Sai**: 
-
-  **Next week:** 
+  **Next week:** Admin account management (ex - change role)
 
 ## Past week team activities:
-* Meetings - Working group meeting (ALL) 02/20/2024
-* Discussion - Yuzhi, Kaijie, Sushmita  02/21/2024
-* Pair programming - (Yuzhi & Sushmita) 02/22/2024, 02/23/2024, 02/25/2024
+* Meetings - Working group meeting (ALL) 03/05/2024
+* Discussion - Yuzhi, Kaijie, Sushmita  03/18/2024
+* Pair programming - (Yuzhi & Sushmita) 03/16/2024, 03/18/2024
 
 
 ## Team Project Decisions:
