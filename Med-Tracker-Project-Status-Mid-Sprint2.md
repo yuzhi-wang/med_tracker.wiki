@@ -26,7 +26,7 @@
 
 ## Current Project Status Summary:
 
-Project is in initial phase of development and we are currently in Sprint2.
+Project is in mid phase of development and we are currently in Sprint2.
 
 ## Team Status Summary:
 Team is currently working on the stories as mentioned below:
