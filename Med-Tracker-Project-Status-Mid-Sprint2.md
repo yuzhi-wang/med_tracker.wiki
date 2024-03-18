@@ -1,5 +1,5 @@
 # Project Med-Tracker Status Update
-## Start of sprint 2
+## Mid of sprint 2
 ## Date:  2024-3-19
 ## Major Project Feature Summary:
 
