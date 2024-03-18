@@ -46,8 +46,8 @@ Team is currently working on the stories as mentioned below:
 
 * **Yuzhi**: Worked on Admin and  Patient dashboard, appointment management service
     
-  **Next week:** **Admin should be able to view all the Appointments(same and Nurse and Doctor)
-                 **New pages for Appointment creation in Patient and Admin
+  **Next week:** *Admin should be able to view all the Appointments(same and Nurse and Doctor)
+                 *New pages for Appointment creation in Patient and Admin
 
 * **Sushmita**: **Patient can view all the Appointment and details(Pending,Accepted,OnTime, Expired)
                 **Nurse and Doctor can view all the Pending appointments(mark the status to Accepted)
