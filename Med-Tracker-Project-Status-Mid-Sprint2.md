@@ -30,31 +30,32 @@ Project is in mid phase of development and we are currently in Sprint2.
 
 ## Team Status Summary:
 Team is currently working on the stories as mentioned below:
- Admin dashboard
- Patient dashboard
- Doctor dashboard
- Nurse dashboard
+ **Admin dashboard
+ **Patient dashboard
+ **Doctor dashboard
+ **Nurse dashboard
 
 ## Team Goals for the upcoming week: 
-Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis
-Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code)
-Admin should be able to view all the Appointments(same and Nurse and Doctor)
-New pages for Appointment creation in Patient and Admin
-Admin account management(ex- change role)
+**Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis
+**Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code)
+**Admin should be able to view all the Appointments(same and Nurse and Doctor)
+**New pages for Appointment creation in Patient and Admin
+**Admin account management(ex- change role)
 
 ## Individual Team Member Status:
 
 * **Yuzhi**: Worked on Admin and  Patient dashboard, appointment management service
     
-  **Next week:** Admin should be able to view all the Appointments(same and Nurse and Doctor), New pages for Appointment creation in Patient and Admin
+  **Next week:** **Admin should be able to view all the Appointments(same and Nurse and Doctor)
+                 **New pages for Appointment creation in Patient and Admin
 
-* **Sushmita**: Patient can view all the Appointment and details(Pending,Accepted,OnTime, Expired)
-                Nurse and Doctor can view all the Pending appointments(mark the status to Accepted)
-                Nurse can add vitals for the Accepted appointments and mark the appointment to OnTime
-                Doctor can add Diagnosis and Treatment plan for the onTime appointments
+* **Sushmita**: **Patient can view all the Appointment and details(Pending,Accepted,OnTime, Expired)
+                **Nurse and Doctor can view all the Pending appointments(mark the status to Accepted)
+                **Nurse can add vitals for the Accepted appointments and mark the appointment to OnTime
+                **Doctor can add Diagnosis and Treatment plan for the onTime appointments
 
-  **Next week:** Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis patient records
-                 Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code)
+  **Next week:** **Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis patient records
+                 **Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code)
 
 * **Kaijie**: Learning on the Jest Test Cases
 
