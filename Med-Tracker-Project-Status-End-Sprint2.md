@@ -38,7 +38,6 @@ Team is currently working on the stories as mentioned below:
 
 ## Team Goals for the upcoming week: 
 * Equipment Management
-* Admin to handle Equipments
 
 ## Individual Team Member Status:
 
