@@ -16,17 +16,17 @@
 |:--|:--|:-- |
 | Signup and Login Page | ✅ | 100% |
 | Appointment Management |  🔶  | 95% |
-| Equipment Management | ⛔️ | 0% |
-| Patient Dashboard| 🔶 | 80% |
-| Doctor Dashboard | 🔶 | 80% |
-| Nurse Dashboard| 🔶 | 80% |
+| Equipment Management | 🔶 | 30% |
+| Patient Dashboard| 🔶 | 85% |
+| Doctor Dashboard | 🔶 | 85% |
+| Nurse Dashboard| 🔶 | 85% |
 | Test| 🔶 | 5% |
 | Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 33% |
 
 
 ## Current Project Status Summary:
 
-Project is in mid phase of development and we are currently in Sprint2.
+Project is in mid phase of development and we are currently in Sprint3.
 
 ## Team Status Summary:
 Team is currently working on the stories as mentioned below:
@@ -36,24 +36,29 @@ Team is currently working on the stories as mentioned below:
  * Nurse dashboard
 
 ## Team Goals for the upcoming week: 
-* Equipment Management
-
+* Filter for Appointment tables
+* Doctor can view all available equipment
+* Nurse can view all equipment appointments
+* Patient can view the equipment appointments for himself
+* Admin can view equipment and equipment appointments
+ 
 ## Individual Team Member Status:
 
-* **Yuzhi**: * Admin should be able to view all the Appointments(same and Nurse and Doctor)
-             * New pages for Appointment creation in Patient and Admin
-
+* **Yuzhi**: * Admin dashboard (Functionality to adapt equipment creation)
+     
     
-  **Next week:** * Equipment Management
+  **Next week:** * Filter for Appointment tables
+                 * Admin can view equipment and equipment appointments
+                 * Patient can view the equipment appointments for himself
                  
 
-* **Sushmita**: * Doctor should mark the status to "Closed" after diagnosis and should be able to see the Closed diagnosis patient records
-                * Doctor and Nurse  can see all the Pending appointments in list and then should be able to search(requires refactoring if code) 
-                * Admin account management where admin is able to edit existing user details and modify the role as required
+* **Sushmita**: * UI changes including appointment Table structure for Nurse and Doctor dashboards 
+                                
+  **Next week:** * Filter for Appointment tables
+                 * Doctor can view all available equipment
+                 * Nurse can view all equipment appointments
 
-  **Next week:** * Equipment Management
-
-* **Kaijie**: * Learning on the Jest Test Cases
+* **Kaijie**: * Learning  and Implementing on the Jest Test Cases
 
   **Next week:**  * Working for Jest test cases for different dashboards and functionalities.
 
@@ -64,13 +69,13 @@ Team is currently working on the stories as mentioned below:
   **Next week:** 
 
 ## Past week team activities:
-* Meetings - Working group meeting (ALL) 03/18/2024
-* Pair programming - (Yuzhi & Sushmita) 03/21/2024, 03/24/2024
-* Discussion - Yuzhi, Kaijie, Sushmita  03/25/2024
+* Pair programming - (Yuzhi & Sushmita) 04/01/2024, 04/02/2024
+* Discussion - Yuzhi, Kaijie, Sushmita  04/02/2024
 
 
 ## Team Project Decisions:
-* No changes since last week
+* Two new collections 1. Equipment  (containing equipment details), 2. Equipment Appointment(containing equipment appointment details)
+* Add Filter for all appointment tables
 
 ## Other Comments:
 No other comments
