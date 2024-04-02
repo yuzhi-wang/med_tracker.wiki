@@ -37,10 +37,10 @@ Team is currently working on the stories as mentioned below:
 
 ## Team Goals for the upcoming week: 
 * Filter for Appointment tables
-* Doctor can view all available equipment
-* Nurse can view all equipment appointments
+* Doctor can view all available equipment and create appointments
+* Nurse can edit all equipment appointments
 * Patient can view the equipment appointments for himself
-* Admin can view equipment and equipment appointments
+* Admin can edit equipment and equipment appointments
  
 ## Individual Team Member Status:
 
@@ -48,15 +48,15 @@ Team is currently working on the stories as mentioned below:
      
     
   **Next week:** * Filter for Appointment tables
-                 * Admin can view equipment and equipment appointments
+                 * Admin can edit equipment and equipment appointments
                  * Patient can view the equipment appointments for himself
                  
 
 * **Sushmita**: * UI changes including appointment Table structure for Nurse and Doctor dashboards 
                                 
   **Next week:** * Filter for Appointment tables
-                 * Doctor can view all available equipment
-                 * Nurse can view all equipment appointments
+                 * Doctor can view all available equipment and create appointments
+                 * Nurse can edit all equipment appointments
 
 * **Kaijie**: * Learning  and Implementing on the Jest Test Cases
 
