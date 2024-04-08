@@ -80,7 +80,7 @@ Team is currently working on the stories as mentioned below:
 
 
 ## Team Project Decisions:
-* Equipment appointments Table to have Date, Start time and End time 
+* Equipment appointments collection to have Date, Start time and End time fields
 
 ## Other Comments:
 No other comments
