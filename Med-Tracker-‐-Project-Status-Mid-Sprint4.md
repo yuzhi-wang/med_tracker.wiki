@@ -16,12 +16,12 @@
 |:--|:--|:-- |
 | Signup and Login Page | ✅ | 100% |
 | Appointment Management |  🔶  | 95% |
-| Equipment Management | 🔶 | 90% |
+| Equipment Management | 🔶 | 95% |
 | Patient Dashboard| 🔶 | 95% |
 | Doctor Dashboard | 🔶 | 95% |
 | Nurse Dashboard| 🔶 | 95% |
 | Test| 🔶 | 40% |
-| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 60% |
+| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 90% |
 
 
 ## Current Project Status Summary:
@@ -45,15 +45,12 @@ Team is currently working on the stories as mentioned below:
  
 ## Individual Team Member Status:
 
-* **Yuzhi**: * Filter for Appointment tables
-             * Admin can edit equipment and equipment appointments
-             * Patient can view the equipment appointments for himself
+* **Yuzhi**:     * Making successful deployment on Firebase
      
     
   **Next week:** * Encryption
                  * Testing
-                 * Sonar cloud
-                 * Deployment           
+                           
 
 * **Sushmita**: * Sonar cloud
                 * Testing
@@ -66,14 +63,14 @@ Team is currently working on the stories as mentioned below:
   **Next week:**  * Implement more Jest test cases
 
 * **Manoj Kumar**:
-  **Next week:** 
+  **Next week:** Usability testing and scenario testing
 
 * **Manoj Sai**: 
-  **Next week:** 
+  **Next week:** Usability testing and scenario testing
 
 ## Past week team activities:
-* Pair programming - (Yuzhi & Sushmita) 04/08/2024, 04/10/2024
-* Discussion - Yuzhi, Sushmita  04/08/2024
+* Pair programming - (Yuzhi & Sushmita) 04/10/2024, 04/14/2024
+* Discussion - Yuzhi, Sushmita  04/14/2024
 
 
 ## Team Project Decisions:
