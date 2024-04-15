@@ -1,6 +1,6 @@
 # Project Med-Tracker Status Update
 ## Mid of sprint 4
-## Date:  2024-4-01
+## Date:  2024-4-15
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -16,17 +16,17 @@
 |:--|:--|:-- |
 | Signup and Login Page | ✅ | 100% |
 | Appointment Management |  🔶  | 95% |
-| Equipment Management | 🔶 | 30% |
-| Patient Dashboard| 🔶 | 85% |
-| Doctor Dashboard | 🔶 | 85% |
-| Nurse Dashboard| 🔶 | 85% |
-| Test| 🔶 | 5% |
-| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 33% |
+| Equipment Management | 🔶 | 90% |
+| Patient Dashboard| 🔶 | 95% |
+| Doctor Dashboard | 🔶 | 95% |
+| Nurse Dashboard| 🔶 | 95% |
+| Test| 🔶 | 40% |
+| Devops(CI/CD,Sonar Cloud, Deployments)| 🔶 | 60% |
 
 
 ## Current Project Status Summary:
 
-Project is in mid phase of development and we are currently in Sprint3.
+Project is in end phase of development and we are currently in the mid of Sprint4.
 
 ## Team Status Summary:
 Team is currently working on the stories as mentioned below:
@@ -34,33 +34,36 @@ Team is currently working on the stories as mentioned below:
  * Patient dashboard
  * Doctor dashboard
  * Nurse dashboard
+ * Equipment Management
+
 
 ## Team Goals for the upcoming week: 
-* Filter for Appointment tables
-* Doctor can view all available equipment and create appointments
-* Nurse can edit all equipment appointments
-* Patient can view the equipment appointments for himself
-* Admin can edit equipment and equipment appointments
+* Encryption
+* Testing
+* Sonar cloud
+* Deployment
  
 ## Individual Team Member Status:
 
-* **Yuzhi**: * Admin dashboard (Functionality to adapt equipment creation)
+* **Yuzhi**: * Filter for Appointment tables
+             * Admin can edit equipment and equipment appointments
+             * Patient can view the equipment appointments for himself
      
     
-  **Next week:** * Filter for Appointment tables
-                 * Admin can edit equipment and equipment appointments
-                 * Patient can view the equipment appointments for himself
-                 
+  **Next week:** * Encryption
+                 * Testing
+                 * Sonar cloud
+                 * Deployment           
 
-* **Sushmita**: * UI changes including appointment Table structure for Nurse and Doctor dashboards 
+* **Sushmita**: * Sonar cloud
+                * Testing
                                 
-  **Next week:** * Filter for Appointment tables
-                 * Doctor can view all available equipment and create appointments
-                 * Nurse can edit all equipment appointments
+  **Next week:** * Testing
+                 * Sonar cloud
 
-* **Kaijie**: * Learning  and Implementing on the Jest Test Cases
+* **Kaijie**: * Working for Jest test cases for different dashboards and functionalities
 
-  **Next week:**  * Working for Jest test cases for different dashboards and functionalities.
+  **Next week:**  * Implement more Jest test cases
 
 * **Manoj Kumar**:
   **Next week:** 
@@ -69,13 +72,11 @@ Team is currently working on the stories as mentioned below:
   **Next week:** 
 
 ## Past week team activities:
-* Pair programming - (Yuzhi & Sushmita) 04/01/2024, 04/02/2024
-* Discussion - Yuzhi, Kaijie, Sushmita  04/02/2024
+* Pair programming - (Yuzhi & Sushmita) 04/08/2024, 04/10/2024
+* Discussion - Yuzhi, Sushmita  04/08/2024
 
 
 ## Team Project Decisions:
-* Two new collections 1. Equipment  (containing equipment details), 2. Equipment Appointment(containing equipment appointment details)
-* Add Filter for all appointment tables
 
 ## Other Comments:
 No other comments
