@@ -71,6 +71,7 @@ Team is currently working on the stories as mentioned below:
 ## Past week team activities:
 * Pair programming - (Yuzhi & Sushmita) 04/10/2024, 04/14/2024
 * Discussion - Yuzhi, Sushmita  04/14/2024
+* Discussion - Kaijie, Sushmita  04/16/2024
 
 
 ## Team Project Decisions:
